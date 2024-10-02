@@ -1,9 +1,9 @@
 Welcome to the ScoreSync wiki!
 
-## [Live Link](https://github.com/AnthonyBotha/KANA/wiki/Live-Link)
+## [Live Link](https://github.com/nicolasborromeo/ScoreSync/wiki/Live-Link)
 https://scoresync.onrender.com/
 
-## [Readme](https://github.com/AnthonyBotha/KANA/blob/main/README.md)
+## [Readme](https://github.com/nicolasborromeo/ScoreSync/wiki/README)
 Here you can find an introduction to ScoreSync
 
 ## [User Stories](https://github.com/AnthonyBotha/KANA/wiki/User-Stories)
