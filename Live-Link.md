@@ -1,0 +1,1 @@
+https://scoresync.onrender.com
