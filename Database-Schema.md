@@ -1,0 +1,1 @@
+![ScoreSync](https://res.cloudinary.com/dklsvbe1v/image/upload/v1727975258/ScoreSync_emvkom.png)
