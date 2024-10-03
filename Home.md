@@ -12,7 +12,7 @@ List of user stories for each feature
 ## [Backend-Routes]()
 List of API routes
 
-## [Database Schema]()
+## [Database Schema](https://github.com/nicolasborromeo/ScoreSync/wiki/Database-Schema)
 Schema of the PostgresQL database
 
 ## [MVP Feature List](https://github.com/nicolasborromeo/ScoreSync/wiki/MVP-Feature-List)
