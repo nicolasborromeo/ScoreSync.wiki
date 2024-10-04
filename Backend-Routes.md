@@ -35,6 +35,23 @@
 * URL: /api/users/current
 * Gets current user's Safe Info + Display Info + External Links
 
+
+## Display Info
+
+### Create User's Display Info:
+
+* Method: POST
+* URL: /api/displayinfo/current
+* Creates the display information for the user's reels.
+* Optional attributes: bio, name, phone, email, jobTitle.
+
+### Updates User's Display Info:
+
+* Method: PUT
+* URL: /api/displayinfo/current
+* Updates the display information for the user's reels.
+* Optional attributes: bio, name, phone, email, jobTitle.
+
 ## Tracks
 User must be logged in
 
