@@ -4,7 +4,7 @@
 
 ## Users
 
-### Get Current User:
+### Get Basic/Safe Current User Info:
 
 * Method: GET
 * URL: /api/session
@@ -29,6 +29,11 @@
 * Creates a new user and logs them in.
 * Requires firstName, lastName, email, username, and password in the request body.
 
+### Get current user's info + associated tables data for the current user:
+
+* Method: GET
+* URL: /api/users/current
+* Gets current user's Safe Info + Display Info + External Links
 
 ## Tracks
 User must be logged in
