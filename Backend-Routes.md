@@ -29,7 +29,7 @@
 * Creates a new user and logs them in.
 * Requires firstName, lastName, email, username, and password in the request body.
 
-### Get current user's info + associated tables data for the current user:
+### Get user's info + associated tables data:
 
 * Method: GET
 * URL: /api/users/current
@@ -37,6 +37,7 @@
 
 
 ## Display Info
+User must be logged in
 
 ### Create User's Display Info:
 
@@ -52,10 +53,29 @@
 * Updates the display information for the user's reels.
 * Optional attributes: bio, name, phone, email, jobTitle.
 
+## External Links
+User must be logged in
+
+### Add User's External Links:
+
+* Method: POST
+* URL: /api/links/current
+* Adds URLs to users profile.
+* Required: URL
+* Optional: Company (as in company name or description)
+
+### Delete User's External Links:
+
+* Method: DELETE
+* URL: /api/links/:linkId
+* Delete the specific External Link associated to the User.
+
+
+
 ## Tracks
 User must be logged in
 
-### Get User's Avatar
+### Get User's Avatar:
 * Method: GET
 * URL: /api/tracks/current
 * Returns the current user's tracks
