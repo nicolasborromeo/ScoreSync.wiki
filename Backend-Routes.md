@@ -2,7 +2,7 @@
 * This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 * Backend uses the following api routes, each route should be proceeded with '/api'
 
-## Users
+# Users
 
 ### Get Basic/Safe Current User Info:
 
@@ -36,7 +36,7 @@
 * Gets current user's Safe Info + Display Info + External Links
 
 
-## Display Info
+# Display Info
 User must be logged in
 
 ### Create User's Display Info:
@@ -53,7 +53,7 @@ User must be logged in
 * Updates the display information for the user's reels.
 * Optional attributes: bio, name, phone, email, jobTitle.
 
-## External Links
+# External Links
 User must be logged in
 
 ### Add User's External Links:
@@ -72,7 +72,7 @@ User must be logged in
 
 
 
-## Tracks
+# Tracks
 User must be logged in
 
 ### Get User's Avatar:
@@ -97,7 +97,7 @@ User must be logged in
 
 
 
-## Reels
+# Reels
 ### Get All User's Reels:
 User must be logged in
 
@@ -133,7 +133,7 @@ User must be logged in
 
 
 
-## Images
+# Images
 
 ### Get All User's Images:
 User must be logged in
