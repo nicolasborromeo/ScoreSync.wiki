@@ -9,7 +9,7 @@ Here you can find an introduction to ScoreSync
 ## [User Stories](https://github.com/nicolasborromeo/ScoreSync/wiki/User-Stories)
 List of user stories for each feature
 
-## [Backend-Routes]()
+## [Backend-Routes](https://github.com/nicolasborromeo/ScoreSync/wiki/Backend-Routes)
 List of API routes
 
 ## [Database Schema](https://github.com/nicolasborromeo/ScoreSync/wiki/Database-Schema)
