@@ -75,15 +75,14 @@ User must be logged in
 # Tracks
 User must be logged in
 
-### Get User's Avatar:
+### Get User's Tracks/Catalog:
 * Method: GET
 * URL: /api/tracks/current
 * Returns the current user's tracks
 
 ### Uploads new tracks to user's library
 * Method: POST
-* URL: /api/tracks
-* Requires title and a file path to the stored track through AWS
+* URL: /api/tracks/
 
 ### Updates User's Tracks
 * Method: PUT
