@@ -96,39 +96,39 @@ User must be logged in
 
 
 
-# Reels
-### Get All User's Reels:
+# Cards
+### Get All User's Cards:
 User must be logged in
 
 * Method: GET
-* URL: /api/reels/current
+* URL: /api/cards/current
 * Returns all the reels of the current user.
 
 
-### Create New Reel:
+### Create New Card:
 User must be logged in
 
 * Method: POST
-* URL: /api/reels
-* Creates a new reel for the current user. 
+* URL: /api/cards
+* Creates a new card for the current user. 
 * Requires a title
 
 
-### Edit a Reel:
+### Card Details/Edit a Card:
 User must be logged in
 
 * Method: PUT
-* URL: /api/reels/:reelId
+* URL: /api/cards/:cardId
 * Edits a reel for the current user. 
 * Requires a title
 
 
-### Delete a Habit:
+### Delete a Card:
 User must be logged in
 
 * Method: DELETE
-* URL: /api/reel/:reelId
-* Deletes a reel for the current user. 
+* URL: /api/cards/:cardId
+* Deletes the specified card for the current user. 
 
 
 
